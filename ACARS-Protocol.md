@@ -27,8 +27,25 @@ To report the aircraft status, the following format is relevant.
         "longitude": "126.44",
         "altitude": "23",
         "ias": "0",
-        "heading": "335",
-        "phase": "gate"
+        "heading": "335"
+    }
+}
+```
+
+## Event dispatch
+There is a series of operational events that you need to report.
+
+|Event no.|Phase|Description|
+|---------|-----|-----------|
+|1|off-block|Aircraft departs the gate to start taxi.|
+|2|on-block|Aircraft arrives at the destination gate.|
+
+To relay a flight event, the following format is relevant.
+```json
+{
+    "intent": "event",
+    "bulk": {
+        "phase": "off-block"
     }
 }
 ```
