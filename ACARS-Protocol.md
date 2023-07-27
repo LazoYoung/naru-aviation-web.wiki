@@ -3,7 +3,7 @@ This page describes the standard protocol for sending flight data through WebSoc
 
 The payload must be equivalent to the serialization of JSON data in string format.
 
-## Authorization
+## Authentication
 The valid API Key must be presented once the connection is established.
 
 Otherwise, any further messages will be rejected by the server.
