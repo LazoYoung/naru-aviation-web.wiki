@@ -1,4 +1,3 @@
-# ACARS Protocol
 This page describes the standard protocol for sending flight data through WebSocket.
 
 The payload must be equivalent to the serialization of JSON data in string format.
