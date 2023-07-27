@@ -23,9 +23,12 @@ To report the aircraft status, the following format is relevant.
 {
     "intent": "report",
     "bulk": {
-        "lat": "37.46",
-        "lon": "126.44",
-        "alt": "23"
+        "latitude": "37.46",
+        "longitude": "126.44",
+        "altitude": "23",
+        "ias": "0",
+        "heading": "335",
+        "phase": "gate"
     }
 }
 ```
