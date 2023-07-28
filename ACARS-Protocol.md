@@ -48,15 +48,15 @@ Response form:
 ## Dispatch a new flight
 
 
-### Charter flight
-Pilots may conduct a charter flight whereby a booking is not required.
+### Unscheduled flight
+Pilots may conduct a flight without booking a flight schedule.
 
 This request shall be used to submit a charter flight plan to begin a new flight.
 ```json
 {
     "intent": "dispatch",
     "bulk": {
-        "charter": "true",
+        "booked": "false",
         "flightplan": {
             "origin": "RKPC",
             "destination": "RKSS",
@@ -81,7 +81,7 @@ The server will respond with an error if it's unable to find a schedule that sta
 {
     "intent": "dispatch",
     "bulk": {
-        "charter": "false",
+        "booked": "true",
         "flightplan": {
             "alternate": "RKPC",
             "cruise": "29000",
