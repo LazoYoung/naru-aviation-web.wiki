@@ -26,17 +26,20 @@ Request form:
 Response form:
 ```json
 {
-    "flightplan": {
-        "origin": "RKPC",
-        "destination": "RKSS",
-        "alternate": "RKPC",
-        "flightno": "NA501",
-        "cruise": "27000",
-        "route": "DCT OLMEN OLME2T"
-    },
-    "schedule": {
-        "departure": "0450",
-        "arrival": "0600"
+    "status": "success",
+    "response": {
+        "flightplan": {
+            "origin": "RKPC",
+            "destination": "RKSS",
+            "alternate": "RKPC",
+            "flightno": "NA501",
+            "cruise": "27000",
+            "route": "DCT OLMEN OLME2T"
+        },
+        "schedule": {
+            "departure": "0450",
+            "arrival": "0600"
+        }
     }
 }
 ```
