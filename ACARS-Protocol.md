@@ -1,6 +1,6 @@
-This is the standard protocol of Naru ACARS, streaming flight data through the WebSocket.
+This is the standard WebSocket protocol for Naru ACARS software.
 
-The payload must be equivalent to the serialization of JSON data in string format.
+The payload must be equivalent to the serialized JSON data in string format.
 
 
 ## Authentication
@@ -51,7 +51,7 @@ Response form:
 ### Unscheduled flight
 Pilots may conduct a flight without booking a flight schedule.
 
-This request shall be used to submit a charter flight plan to begin a new flight.
+This request shall be used to start an unscheduled flight.
 ```json
 {
     "intent": "dispatch",
