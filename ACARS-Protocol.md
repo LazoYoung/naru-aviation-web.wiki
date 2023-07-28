@@ -48,8 +48,10 @@ Response form:
 ## Dispatch a new flight
 
 
-### Without booking
-This request shall be used to submit a flight plan and start a new flight.
+### Charter flight
+Pilots may conduct a charter flight whereby a booking is not required.
+
+This request shall be used to submit a charter flight plan to begin a new flight.
 ```json
 {
     "intent": "dispatch",
@@ -68,8 +70,8 @@ This request shall be used to submit a flight plan and start a new flight.
 ```
 
 
-### With booking
-This request is used to start a flight with the latest reserved flight plan.
+### Scheduled flight
+This request is used to start a flight with the latest reserved schedule.
 
 The `bulk.flightplan` object presents what data should be replaced from the original plan.
 
