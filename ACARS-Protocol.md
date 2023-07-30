@@ -37,8 +37,7 @@ Response form:
             "route": "DCT OLMEN OLME2T"
         },
         "schedule": {
-            "departure": "0450",
-            "arrival": "0600"
+            "depart": "20230730T020450Z"
         }
     }
 }
@@ -115,15 +114,15 @@ There is a series of operational events that you need to report.
 
 |Event no.|Phase|Description|
 |---------|-----|-----------|
-|1|departure|Aircraft departs the gate. (EOBT)|
-|2|arrival|Aircraft arrives at the destination gate.|
+|1|depart|Aircraft departs the gate. (EOBT)|
+|2|arrive|Aircraft arrives at the destination gate.|
 
 To relay a flight event, the following format is relevant.
 ```json
 {
     "intent": "event",
     "bulk": {
-        "phase": "departure"
+        "phase": "depart"
     }
 }
 ```
