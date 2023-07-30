@@ -37,7 +37,7 @@ Response form:
             "route": "DCT OLMEN OLME2T"
         },
         "schedule": {
-            "depart": "20230730T020450Z"
+            "depart": "20230730T0450Z"
         }
     }
 }
@@ -55,7 +55,7 @@ This request shall be used to start an unscheduled flight.
 {
     "intent": "dispatch",
     "bulk": {
-        "booked": "false",
+        "scheduled": "false",
         "flightplan": {
             "origin": "RKPC",
             "destination": "RKSS",
@@ -80,7 +80,7 @@ The server will respond with an error if it's unable to find a schedule that sta
 {
     "intent": "dispatch",
     "bulk": {
-        "booked": "true",
+        "scheduled": "true",
         "flightplan": {
             "alternate": "RKPC",
             "cruise": "29000",
