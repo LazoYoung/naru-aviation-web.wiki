@@ -1,9 +1,8 @@
 This page describes every possible flight status code.
 
-|Code|Description|
+|Code|Flight status|
 |----|-----------|
-|0|Flight planned|
-|1|Boarding|
-|2|Departing|
-|3|En route|
-|4|Arriving|
+|0|Boarding|
+|1|Departing|
+|2|En route|
+|3|Arriving|
