@@ -1,5 +1,5 @@
 # Models
-Summary of every model
+Summary of the essential models
 
 ## Booking
 - Each record represents a future flight reserved by the pilot.
