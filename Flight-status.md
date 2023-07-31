@@ -2,8 +2,8 @@ This page describes every possible flight status code.
 
 |Code|Flight status|
 |----|-----------|
-|0|Before flight|
+|0|Preflight|
 |1|Boarding|
 |2|Departing|
-|3|En route|
+|3|Cruising|
 |4|Arriving|
