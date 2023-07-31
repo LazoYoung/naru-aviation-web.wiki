@@ -116,7 +116,7 @@ There is a series of operational events that you need to report.
 
 |Event no.|Phase|Description|
 |---------|-----|-----------|
-|1|depart|Aircraft departs the gate. (EOBT)|
+|1|depart|Aircraft departs the gate.|
 |2|arrive|Aircraft arrives at the destination gate.|
 
 To relay a flight event, the following format is relevant.
