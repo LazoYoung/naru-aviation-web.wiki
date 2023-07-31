@@ -34,7 +34,8 @@ Response form:
             "alternate": "RKPC",
             "flightno": "NA501",
             "cruise": "27000",
-            "route": "DCT OLMEN OLME2T"
+            "route": "DCT OLMEN OLME2T",
+            "remarks": ""
         },
         "schedule": {
             "depart": "20230730T0450Z"
@@ -44,7 +45,7 @@ Response form:
 ```
 
 
-## Dispatch a new flight
+## Start a new flight
 
 
 ### Unscheduled flight
@@ -53,7 +54,7 @@ Pilots may conduct a flight without booking a flight schedule.
 This request shall be used to start an unscheduled flight.
 ```json
 {
-    "intent": "dispatch",
+    "intent": "start",
     "bulk": {
         "scheduled": "false",
         "flightplan": {
@@ -62,7 +63,8 @@ This request shall be used to start an unscheduled flight.
             "alternate": "RKPC",
             "flightno": "NA501",
             "cruise": "27000",
-            "route": "DCT OLMEN OLME2T"
+            "route": "DCT OLMEN OLME2T",
+            "remarks": ""
         }
     }
 }
@@ -70,7 +72,7 @@ This request shall be used to start an unscheduled flight.
 
 
 ### Scheduled flight
-This request is used to start a flight with the latest reserved schedule.
+This request is used to start a flight with the latest booked schedule.
 
 The `bulk.flightplan` object presents what data should be replaced from the original plan.
 
@@ -78,7 +80,7 @@ The server will respond with an error if it's unable to find a schedule that sta
 
 ```json
 {
-    "intent": "dispatch",
+    "intent": "start",
     "bulk": {
         "scheduled": "true",
         "flightplan": {
