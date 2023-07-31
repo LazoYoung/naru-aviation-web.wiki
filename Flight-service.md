@@ -1,12 +1,12 @@
 # Service flow
 
 ## Scheduled flight
-1. `Booking` record is inserted as soon as a pilot books his flight.
+1. `Booking` and `Flightplan` record is inserted as soon as a pilot books his flight.
 2. `Flight` record is inserted 30 minutes before EOBT.
 3. `Booking` record is deleted 30 minutes before EOBT.
 
 ## Unscheduled flight
-1. `Flight` record is inserted as soon as a pilot logs on via ACARS.
+1. `Flight` and `Flightplan` record is inserted as soon as a pilot logs on via ACARS.
 
 ## End of flight
 - `Logbook` and `Itinerary` record is inserted upon reaching its destination.
@@ -17,9 +17,10 @@
 # Database schema
 
 ## Pilots
-> `Booking` belong to `Flight`, cascading on its deletion.
+> `Flightplan` belong to `Flight`, cascading on its deletion.
 
 - Booking: future flights reserved by pilots
+- Flightplan: plans and schedules of each flight
 - Flight: live flights
 - Logbook: flight history
 
