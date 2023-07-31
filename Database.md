@@ -1,14 +1,16 @@
-# Models
-Summary of the essential models
+# Flight models
+A pair of `Booking` and `Flightplan` records belong to a `Flight`. If the flight is either canceled or completed, those records are deleted.
+
+A `Logbook` record is created if the flight has been completed as planned.
 
 ## Booking
-- Each record represents a future flight reserved by the pilot.
-- A record is deleted if the pilot cancels the flight.
+Represents future flights reserved by pilots.
+
+## Flightplan
+Represents flight plans.
 
 ## Flight
-- Each record represents a live flight.
-- A record is deleted if the pilot completes their flight or logs off.
+Represents flights.
 
 ## Logbook
-- Each record represents a previous flight.
-- A record is inserted if the pilot completes their flight.
+Represents a previous flight.
