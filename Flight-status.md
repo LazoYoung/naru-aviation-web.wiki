@@ -1,9 +1,9 @@
 This page describes every possible flight status code.
 
-|Code|Flight status|
-|----|-----------|
-|0|Preflight|
-|1|Boarding|
-|2|Departing|
-|3|Cruising|
-|4|Arriving|
+|Code|Flight status|Condition|
+|----|-------------|---------|
+|0|Preflight|ACARS is offline.|
+|1|Boarding|Engines are off.|
+|2|Departing|Aircraft hasn't took off.|
+|3|Cruising|Aircraft is airborne.|
+|4|Arriving|Aircraft has landed.|
