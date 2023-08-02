@@ -1,13 +1,12 @@
 # Service flow
 
 ## Scheduled flight
-1. `Booking` and `Flightplan` is inserted as soon as a pilot books his flight.
+1. `Booking` is inserted as soon as a pilot books his flight.
 2. `Flight` is inserted 30 minutes before EOBT.
-3. Subsequently, `Flightplan`'s foreign key is updated.
-4. Subsequently, `Booking` is deleted.
+3. Subsequently, `Booking` is deleted.
 
 ## Unscheduled flight
-1. `Flight` and `Flightplan` is inserted as soon as a pilot logs on via ACARS.
+1. `Flight` is inserted as soon as a pilot logs on via ACARS.
 
 ## End of flight
 - `Logbook` and `Itinerary` is inserted upon reaching its destination.
@@ -21,8 +20,6 @@
 > `Flightplan` belongs to either `Booking` or `Flight`, cascading on its deletion.
 
 - Booking: future flights reserved by pilots
-- Flightplan: plans and schedules of each flight
-- Flight: live flights
 - Logbook: flight history
 
 ## Passengers
