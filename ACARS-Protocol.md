@@ -27,6 +27,7 @@ Possible response:
 ```json
 {
     "status": "200",
+    "message": "Success"
     "response": {
         "flightplan": {
             "origin": "RKPC",
@@ -43,11 +44,11 @@ Possible response:
     }
 }
 ```
-|status code|response|remarks|
-|-----------|--------|-------|
-|200|JSON|Booking data is parsed to JSON.|
-|404|`Not found`|The pilot hasn't booked a flight.|
-|500|`Server error`||
+|status|message|response|remarks|
+|-----------|-------|--------|-------|
+|200|`Success`|JSON|Booking data is parsed to JSON.|
+|404|`Not Found`||The pilot hasn't booked a flight.|
+|500|`Server Error`|||
 
 
 ## Start a new flight
@@ -75,11 +76,11 @@ This request shall be used to start an unscheduled flight.
 ```
 
 Possible response:
-|status code|response|remarks|
-|-----------|--------|-------|
-|200|`Success`|New flight is submitted.|
-|400|`Bad request`|The form is either incomplete or invalid.|
-|500|`Server error`||
+|status|message|response|remarks|
+|-----------|-------|--------|-------|
+|200|`Success`|JSON|Booking data is parsed to JSON.|
+|400|`Bad Request`||The form is either incomplete or invalid.|
+|500|`Server Error`|||
 
 
 
@@ -104,6 +105,13 @@ The server will respond with an error if it's unable to find a schedule that sta
 }
 ```
 
+Possible response:
+|status code|response|remarks|
+|-----------|--------|-------|
+|200|`Success`|New flight is submitted.|
+|400|`Bad Request`|The form is either incomplete or invalid.|
+|404|`Not found`|The pilot has not booked a flight.|
+|500|`Server Error`||
 
 
 ## Status report
