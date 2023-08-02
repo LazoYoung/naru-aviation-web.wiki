@@ -8,6 +8,17 @@ Plain API Key must be presented once the connection is established.
 
 Otherwise, any further messages will be rejected by the server.
 
+Request form:
+```
+my-api-key
+```
+
+Possible response:
+|status|message|response|remarks|
+|-----------|-------|--------|-------|
+|200|`Success`|||
+|400|`Bad Request`||API key is not valid.|
+|500|`Server Error`|||
 
 ## Fetching data
 You may request to fetch information about the pilot.
