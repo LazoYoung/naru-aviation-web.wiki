@@ -9,7 +9,7 @@ Plain API Key must be presented once the connection is established.
 Otherwise, any further messages will be rejected by the server.
 
 Request form:
-```
+```json
 {
     "intent": "auth",
     "bulk": {
