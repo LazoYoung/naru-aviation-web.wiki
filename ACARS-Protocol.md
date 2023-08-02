@@ -10,7 +10,12 @@ Otherwise, any further messages will be rejected by the server.
 
 Request form:
 ```
-my-api-key
+{
+    "intent": "auth",
+    "bulk": {
+        "key": "your-api-key"
+    }
+}
 ```
 
 Possible response:
