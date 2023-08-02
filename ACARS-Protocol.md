@@ -26,6 +26,7 @@ Request form:
 Possible response:
 ```json
 {
+    "type": "response",
     "status": "200",
     "message": "Success"
     "response": {
@@ -81,7 +82,6 @@ Possible response:
 |200|`Success`|JSON|Booking data is parsed to JSON.|
 |400|`Bad Request`||The form is either incomplete or invalid.|
 |500|`Server Error`|||
-
 
 
 ### Scheduled flight
