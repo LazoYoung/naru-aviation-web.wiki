@@ -22,8 +22,9 @@ Possible response:
 |status|message|response|remarks|
 |-----------|-------|--------|-------|
 |200|`Success`|||
-|400|`Bad Request`|`Key is invalid.`||
+|400|`Bad Request`|`Request form is invalid.`||
 |403|`Forbidden`|`Key already in use.`||
+|404|`Not Found`|`Key does not match.`||
 |500|`Server Error`|||
 
 ## Fetching data
@@ -97,7 +98,7 @@ Possible response:
 |status|message|response|remarks|
 |-----------|-------|--------|-------|
 |200|`Success`|JSON|Booking data is parsed to JSON.|
-|400|`Bad Request`||The form is either incomplete or invalid.|
+|400|`Bad Request`||Request form is either incomplete or invalid.|
 |500|`Server Error`|||
 
 
@@ -126,7 +127,7 @@ Possible response:
 |status code|response|remarks|
 |-----------|--------|-------|
 |200|`Success`|New flight is submitted.|
-|400|`Bad Request`|The form is either incomplete or invalid.|
+|400|`Bad Request`|Request form is either incomplete or invalid.|
 |404|`Not found`|The pilot has not booked a flight.|
 |500|`Server Error`||
 
@@ -144,25 +145,6 @@ Failing to comply may result in a flight cancellation. The correct format is as 
         "altitude": "23",
         "ias": "0",
         "heading": "335"
-    }
-}
-```
-
-
-## Event relay
-There is a series of operational events that you need to report.
-
-|Event no.|Phase|Description|
-|---------|-----|-----------|
-|1|depart|Aircraft departs the gate.|
-|2|arrive|Aircraft arrives at the destination gate.|
-
-To relay a flight event, the following format is relevant.
-```json
-{
-    "intent": "event",
-    "bulk": {
-        "phase": "depart"
     }
 }
 ```
