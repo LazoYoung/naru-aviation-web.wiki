@@ -17,7 +17,8 @@ Possible response:
 |status|message|response|remarks|
 |-----------|-------|--------|-------|
 |200|`Success`|||
-|400|`Bad Request`||API key is not valid.|
+|400|`Bad Request`|`Key is invalid.`||
+|403|`Forbidden`|`Key already in use.`||
 |500|`Server Error`|||
 
 ## Fetching data
