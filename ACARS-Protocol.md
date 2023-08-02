@@ -26,7 +26,7 @@ Request form:
 Possible response:
 ```json
 {
-    "type": "response",
+    "intent": "response",
     "status": "200",
     "message": "Success"
     "response": {
