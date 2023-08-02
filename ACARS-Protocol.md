@@ -23,10 +23,10 @@ Request form:
     }
 }
 ```
-Response form:
+Possible response:
 ```json
 {
-    "status": "success",
+    "status": "200",
     "response": {
         "flightplan": {
             "origin": "RKPC",
@@ -43,10 +43,14 @@ Response form:
     }
 }
 ```
+|status code|response|remarks|
+|-----------|--------|-------|
+|200|JSON|Booking data is parsed to JSON.|
+|404|`Not found`|The pilot hasn't booked a flight.|
+|500|`Server error`||
 
 
 ## Start a new flight
-
 
 ### Unscheduled flight
 Pilots may conduct a flight without booking a flight schedule.
@@ -70,6 +74,14 @@ This request shall be used to start an unscheduled flight.
 }
 ```
 
+Possible response:
+|status code|response|remarks|
+|-----------|--------|-------|
+|200|`Success`|New flight is submitted.|
+|400|`Bad request`|The form is either incomplete or invalid.|
+|500|`Server error`||
+
+
 
 ### Scheduled flight
 This request is used to start a flight with the latest booked schedule.
@@ -91,6 +103,7 @@ The server will respond with an error if it's unable to find a schedule that sta
     }
 }
 ```
+
 
 
 ## Status report
