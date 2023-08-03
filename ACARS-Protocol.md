@@ -76,11 +76,9 @@ Possible response:
 ## Start a new flight
 
 ### Unscheduled flight
-> Discarded feature due to complexity.
+Pilots may conduct a flight without booking a flight schedule.
 
-~~Pilots may conduct a flight without booking a flight schedule.~~
-
-~~This request shall be used to start an unscheduled flight.~~
+This request shall be used to start an unscheduled flight.
 ```json
 {
     "intent": "start",
