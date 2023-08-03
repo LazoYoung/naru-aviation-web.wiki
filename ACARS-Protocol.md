@@ -100,11 +100,12 @@ This request shall be used to start an unscheduled flight.
 }
 ```
 
-~~Possible response:~~
+Possible response:
 |status|message|response|remarks|
 |-----------|-------|--------|-------|
 |200|`Success`|New flight is submitted.||
 |400|`Bad Request`||Request form is either incomplete or invalid.|
+|441|`In flight`|The flight has already started.||
 |500|`Server Error`|||
 
 
@@ -136,6 +137,7 @@ Possible response:
 |400|`Bad Request`|Request form is either incomplete or invalid.||
 |404|`Not found`|The pilot has not booked a flight.||
 |440|`Before flight`|`Unix timestamp`|The preflight begins later.||
+|441|`In flight`|The flight has already started.||
 |500|`Server Error`|||
 
 
