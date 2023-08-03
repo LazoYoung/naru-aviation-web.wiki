@@ -49,11 +49,14 @@ Possible response:
     "message": "Success"
     "response": {
         "flightplan": {
+            "callsign": "NA123",
+            "aircraft": "A320",
             "origin": "RKPC",
+            "alternate": "RKPK",
             "destination": "RKSS",
-            "alternate": "RKPC",
-            "flightno": "NA501",
-            "cruise": "27000",
+            "altitude": "27000",
+            "off_block": "20230730T0450Z",
+            "on_block": "20230730T0600Z",
             "route": "DCT OLMEN OLME2T",
             "remarks": ""
         },
@@ -82,11 +85,14 @@ This request shall be used to start an unscheduled flight.
     "bulk": {
         "scheduled": "false",
         "flightplan": {
+            "callsign": "NA123",
+            "aircraft": "A320",
             "origin": "RKPC",
+            "alternate": "RKPK",
             "destination": "RKSS",
-            "alternate": "RKPC",
-            "flightno": "NA501",
-            "cruise": "27000",
+            "altitude": "27000",
+            "off_block": "20230730T0450Z",
+            "on_block": "20230730T0600Z",
             "route": "DCT OLMEN OLME2T",
             "remarks": ""
         }
@@ -116,7 +122,7 @@ The server will respond with an error if it's unable to find a schedule that sta
         "scheduled": "true",
         "flightplan": {
             "alternate": "RKPC",
-            "cruise": "29000",
+            "altitude": "29000",
             "route": "KAMI1W KAMIT Y722 OLMEN OLME2T"
         }
     }
