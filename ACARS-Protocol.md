@@ -76,9 +76,11 @@ Possible response:
 ## Start a new flight
 
 ### Unscheduled flight
-Pilots may conduct a flight without booking a flight schedule.
+> Discarded feature due to complexity.
 
-This request shall be used to start an unscheduled flight.
+~~Pilots may conduct a flight without booking a flight schedule.~~
+
+~~This request shall be used to start an unscheduled flight.~~
 ```json
 {
     "intent": "start",
@@ -100,7 +102,7 @@ This request shall be used to start an unscheduled flight.
 }
 ```
 
-Possible response:
+~~Possible response:~~
 |status|message|response|remarks|
 |-----------|-------|--------|-------|
 |200|`Success`|New flight is submitted.||
