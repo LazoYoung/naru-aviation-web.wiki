@@ -1,7 +1,20 @@
 This is the standard WebSocket protocol for Naru ACARS software.
 
-The payload must be equivalent to the serialized JSON data in string format.
 
+## Concept
+Every request presented below follows the common JSON format.
+```
+{
+    "intent": INTENT,
+    "ident": IDENT,
+    "bulk": BULK
+}
+```
+|Attribute|Type|Definition|
+|---------|----|----------|
+|_INTENT_|Text|Some text which designates the request type|
+|_IDENT_|Text|Any text which persists in the message sent back from the server|
+|_BULK_|Object|Body of the request|
 
 ## Authentication
 Plain API Key must be presented once the connection is established.
@@ -12,6 +25,7 @@ Request form:
 ```json
 {
     "intent": "auth",
+    "ident": "1",
     "bulk": {
         "key": "your-api-key"
     }
@@ -36,6 +50,7 @@ Request form:
 ```json
 {
     "intent": "fetch",
+    "ident": "2",
     "bulk": {
         "type": "booking"
     }
@@ -82,6 +97,7 @@ This request shall be used to start an unscheduled flight.
 ```json
 {
     "intent": "start",
+    "ident": "2",
     "bulk": {
         "scheduled": "false",
         "flightplan": {
@@ -119,6 +135,7 @@ The server will respond with an error if it's unable to find a schedule that sta
 ```json
 {
     "intent": "start",
+    "ident": "2",
     "bulk": {
         "scheduled": "true",
         "flightplan": {
@@ -142,6 +159,8 @@ Possible response:
 
 
 ## Status report
+> `ident` attribute is not required here since the server won't reply back to this message
+
 The aircraft status should be reported every less than a minute.
 
 Failing to comply may result in a flight cancellation. The correct format is as follows.
