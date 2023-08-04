@@ -169,12 +169,39 @@ Failing to comply may result in a flight cancellation. The correct format is as 
 {
     "intent": "report",
     "bulk": {
-        "status": "0"
         "latitude": "37.46",
         "longitude": "126.44",
         "altitude": "23",
         "ias": "0",
         "heading": "335"
+    }
+}
+```
+
+
+## Event report
+> `ident` attribute is not required here since the server won't reply back to this message
+
+The flight event should be reported thoroughly.
+
+### Status change
+```json
+{
+    "intent": "event",
+    "bulk": {
+        "event": "status",
+        "status": "1"
+    }
+}
+```
+
+### Divert to another airport
+```json
+{
+    "intent": "event",
+    "bulk": {
+        "event": "divert",
+        "airport": "RKPK"
     }
 }
 ```
