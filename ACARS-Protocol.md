@@ -60,6 +60,7 @@ Possible response:
 ```json
 {
     "intent": "response",
+    "ident": "2",
     "status": "200",
     "message": "Success"
     "response": {
