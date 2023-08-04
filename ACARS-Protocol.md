@@ -70,6 +70,7 @@ Possible response:
             "origin": "RKPC",
             "alternate": "RKPK",
             "destination": "RKSS",
+            "altitude": "27000",
             "off_block": "20230730T0450Z",
             "on_block": "20230730T0600Z",
             "route": "DCT OLMEN OLME2T",
@@ -106,6 +107,7 @@ This request shall be used to start an unscheduled flight.
             "origin": "RKPC",
             "alternate": "RKPK",
             "destination": "RKSS",
+            "altitude": "27000",
             "off_block": "20230730T0450Z",
             "on_block": "20230730T0600Z",
             "route": "DCT OLMEN OLME2T",
@@ -139,6 +141,7 @@ The server will respond with an error if it's unable to find a schedule that sta
         "scheduled": "true",
         "flightplan": {
             "alternate": "RKPC",
+            "altitude": "29000",
             "route": "KAMI1W KAMIT Y722 OLMEN OLME2T"
         }
     }
