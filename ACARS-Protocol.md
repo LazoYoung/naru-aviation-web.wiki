@@ -169,6 +169,7 @@ Failing to comply may result in a flight cancellation. The correct format is as 
 {
     "intent": "report",
     "bulk": {
+        "status": "0"
         "latitude": "37.46",
         "longitude": "126.44",
         "altitude": "23",
