@@ -146,14 +146,14 @@ The server will respond with an error if it's unable to find a schedule that sta
 ```
 
 Possible response:
-|code|status|response|remarks|
-|----|------|--------|-------|
-|200|`Success`|New flight is submitted.||
-|400|`Bad Request`|Request form is either incomplete or invalid.||
-|404|`Not found`|The pilot has not booked a flight.||
-|440|`Before flight`|`Unix timestamp`|The preflight begins later.||
-|450|`Bad state`|The flight has already started.||
-|500|`Server Error`|||
+|status|message|response|
+|------|-------|--------|
+|200|`Success`|New flight is submitted.|
+|400|`Bad Request`|Request form is either incomplete or invalid.|
+|404|`Not found`|The pilot has not booked a flight.|
+|440|`Before flight`|`Unix timestamp`|The preflight begins later.|
+|450|`Bad state`|The flight has already started.|
+|500|`Server Error`||
 
 
 ## Status report
