@@ -70,13 +70,13 @@ Possible response:
             "origin": "RKPC",
             "alternate": "RKPK",
             "destination": "RKSS",
-            "off_block": "20230730T0450Z",
-            "on_block": "20230730T0600Z",
+            "off_block": "2023-07-30T04:50:00Z",
+            "on_block": "2023-07-30T06:00:00Z",
             "route": "DCT OLMEN OLME2T",
             "remarks": ""
         },
         "schedule": {
-            "depart": "20230730T0450Z"
+            "depart": "2023-07-30T04:50:00Z"
         }
     }
 }
@@ -106,8 +106,8 @@ This request shall be used to start an unscheduled flight.
             "origin": "RKPC",
             "alternate": "RKPK",
             "destination": "RKSS",
-            "off_block": "20230730T0450Z",
-            "on_block": "20230730T0600Z",
+            "off_block": "2023-07-30T04:50:00Z",
+            "on_block": "2023-07-30T06:00:00Z",
             "route": "DCT OLMEN OLME2T",
             "remarks": ""
         }
