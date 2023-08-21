@@ -74,9 +74,6 @@ Possible response:
             "on_block": "2023-07-30T06:00:00Z",
             "route": "DCT OLMEN OLME2T",
             "remarks": ""
-        },
-        "schedule": {
-            "depart": "2023-07-30T04:50:00Z"
         }
     }
 }
