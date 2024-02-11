@@ -87,10 +87,10 @@ Possible response:
 
 ## Start a new flight
 
-### Unscheduled flight
+### Charter flight
 Pilots may conduct a flight without booking a flight schedule.
 
-This request shall be used to start an unscheduled flight.
+This request shall be used to start a charter flight.
 ```json
 {
     "intent": "start",
@@ -116,7 +116,8 @@ Possible response:
 |status|message|response|remarks|
 |-----------|-------|--------|-------|
 |200|`Success`|New flight is submitted.||
-|400|`Bad Request`||Request form is either incomplete or invalid.|
+|400|`Bad request`||Request form is either incomplete or invalid.|
+|401|`Bad callsign`|Callsign is in use.||
 |450|`Bad state`|The flight has already started.||
 |500|`Server Error`|||
 
@@ -147,6 +148,7 @@ Possible response:
 |------|-------|--------|
 |200|`Success`|New flight is submitted.|
 |400|`Bad Request`|Request form is either incomplete or invalid.|
+|401|`Bad callsign`|Callsign is in use.|
 |404|`Not found`|The pilot has not booked a flight.|
 |440|`Before flight`|`Unix timestamp`|The preflight begins later.|
 |450|`Bad state`|The flight has already started.|
