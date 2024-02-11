@@ -5,14 +5,14 @@
 2. `Flight` is inserted 30 minutes before EOBT.
 3. Subsequently, `Booking` is deleted.
 
-## Unscheduled flight
+## Charter flight
 1. `Flight` is inserted as soon as a pilot logs on via ACARS.
 
-## End of flight
-- `Logbook` and `Itinerary` is inserted upon reaching its destination.
+## Termination
+- `Logbook` and `Itinerary` are inserted upon reaching destination.
 - `Flight` is deleted if the pilot cancels the flight.
-- `Flight` is deleted if the pilot stays offline for 30 minutes.
-- `Flight` is deleted if it reached its destination and the pilot is offline.
+- `Flight` is deleted if the pilot stays offline for 30 minutes or more.
+- `Flight` is deleted once the aircraft reaches its destination.
 
 # Database schema
 
