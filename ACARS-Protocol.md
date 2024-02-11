@@ -154,6 +154,24 @@ Possible response:
 |500|`Server Error`||
 
 
+## Cancel flight
+This request is used to suspend the current flight.
+
+```json
+{
+    "intent": "cancel",
+    "ident": "2",
+}
+```
+
+Possible response:
+|status|message|response|
+|------|-------|--------|
+|200|`Success`|Flight is cancelled.|
+|450|`Bad state`|There is no flight.|
+|500|`Server error`|Internal error.|
+
+
 ## Status report
 > `ident` attribute is not required here since the server won't reply back to this message
 
